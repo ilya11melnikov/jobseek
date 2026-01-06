@@ -1,0 +1,189 @@
+@use '../helpers/variables' as *;
+@use '../helpers/extends/extends' as *;
+
+.job-header {
+	background-color: $color_white;
+	border-bottom: 1px solid $color_border;
+	padding: 2rem 0;
+
+	@media (max-width: $point_5) {
+		padding: 1.5rem 0;
+	}
+}
+
+.header__w {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	@media (max-width: $point_5) {
+		flex-wrap: wrap;
+		row-gap: 1.5rem;
+		justify-content: center;
+		position: relative;
+	}
+}
+
+.header__logo_nav_wrap {
+	display: flex;
+	gap: 3.2rem;
+
+	@media (max-width: $point_5) {
+		width: 100%;
+		justify-content: center;
+	}
+}
+
+.header__mobile_menu {
+	display: none;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	padding: 0.5rem;
+
+	@media (max-width: $point_5) {
+		display: block;
+		order: 2;
+		margin-left: auto;
+	}
+}
+
+.header__mobile_menu_icon {
+	width: 2.4rem;
+	height: 2.4rem;
+}
+
+.logo__link {
+	font-family: $font_1;
+	font-size: 2.2rem;
+	font-weight: 800;
+	line-height: 1.2;
+	color: $color_black;
+	text-decoration: none;
+	transition: color $transition_dur ease;
+
+	span {
+		font-weight: 600;
+	}
+}
+
+.header__nav {
+	@media (max-width: $point_5) {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100vh;
+		background-color: $color_white;
+		z-index: 999;
+		transform: translateX(-100%);
+		transition: transform $transition_dur ease;
+		padding: 2rem;
+		overflow-y: auto;
+
+		&.active {
+			transform: translateX(0);
+		}
+	}
+}
+
+.header__nav_list {
+	display: flex;
+	align-items: center;
+	column-gap: 3.2rem;
+
+	@media (max-width: $point_5) {
+		flex-direction: column;
+		align-items: flex-start;
+		row-gap: 2rem;
+		margin-top: 4rem;
+	}
+}
+
+.header__nav_close {
+	display: none;
+	position: absolute;
+	top: 2rem;
+	right: 2rem;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	padding: 0.5rem;
+
+	@media (max-width: $point_5) {
+		display: block;
+	}
+}
+
+.header__nav_close_icon {
+	width: 2.4rem;
+	height: 2.4rem;
+}
+
+.header__nav_link {
+	font-family: $font_1;
+	font-size: 1.6rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: $color_text;
+	text-decoration: none;
+	transition: color $transition_dur ease;
+	position: relative;
+	padding-bottom: 0.5rem;
+
+	&:hover {
+		color: $color_title;
+	}
+
+	&--active {
+		color: $color_accent;
+		font-weight: 500;
+
+		&::after {
+			content: '';
+			position: absolute;
+			bottom: -2.8rem;
+			left: 0;
+			width: 100%;
+			height: 2px;
+			background-color: $color_accent;
+		}
+	}
+
+	@media (max-width: $point_5) {
+		font-size: 1.4rem;
+	}
+}
+
+.header__user {
+	@media (max-width: $point_5) {
+		position: absolute;
+		right: 0;
+		top: -5;
+	}
+}
+
+.header__user_btn {
+	width: 4rem;
+	height: 4rem;
+	border-radius: 50%;
+	background-color: $color_black;
+	color: $color_white;
+	font-family: $font_1;
+	font-size: 1.6rem;
+	font-weight: 600;
+	border: none;
+	cursor: pointer;
+	transition: background-color $transition_dur ease;
+
+	&:hover {
+		background-color: $color_title;
+	}
+
+	@media (max-width: $point_5) {
+		width: 3.5rem;
+		height: 3.5rem;
+		font-size: 1.4rem;
+	}
+}
+

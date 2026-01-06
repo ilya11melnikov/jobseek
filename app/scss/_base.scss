@@ -1,0 +1,73 @@
+@use './helpers/abstracts' as *;
+
+html {
+	font-size: 10px;
+
+	@media (min-width: 1499.98px) and (max-width: 1799.98px) {
+		font-size: 8px;
+	}
+	@media (min-width: 1319.98px) and (max-width: 1499.98px) {
+		font-size: 7px;
+	}
+	@media (min-width: 1149.98px) and (max-width: 1319.98px) {
+		font-size: 6px;
+	}
+	@media (min-width: 1023.98px) and (max-width: 1149.98px) {
+		font-size: 5px;
+	}
+}
+
+html,
+body {
+	height: 100%;
+	font-family: $font_1;
+	font-weight: 400;
+	scroll-behavior: smooth;
+}
+
+.body.body--overflow_hidden {
+	overflow: hidden;
+}
+
+.wrapper {
+	width: 100%;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-height: 100%;
+	overflow: hidden;
+}
+
+.main {
+	flex-grow: 1;
+	background-color: #f9fafb;
+
+	@media (max-width: $point_5) {
+		padding-bottom: 14rem;
+	}
+}
+
+.section {
+	padding: 8rem 0;
+	width: 100%;
+
+	&.section--search {
+		padding: 3rem 0;
+	}
+
+	&.section--jobs {
+		padding: 4rem 0;
+	}
+}
+
+.container {
+	padding: 0 12rem;
+	max-width: 144rem;
+	width: 100%;
+	margin: 0 auto;
+
+	@media (max-width: $point_5) {
+		padding: 0 1.5rem;
+	}
+}
+

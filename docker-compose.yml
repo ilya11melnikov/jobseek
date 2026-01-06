@@ -1,0 +1,27 @@
+services:
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: just-page-nextjs
+    restart: unless-stopped
+    networks:
+      - just-page-network
+
+  nginx:
+    image: nginx:alpine
+    container_name: just-page-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - nextjs
+    networks:
+      - just-page-network
+
+networks:
+  just-page-network:
+    driver: bridge
+

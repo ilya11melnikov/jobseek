@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<title>Document</title>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+		<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body class="body">
+		<div class="wrapper">
+			<header class="job-header">
+	<div class="container">
+		<div class="header__w">
+			<div class="header__logo_nav_wrap">
+				<div class="logo">
+					<href="#" class="logo__link">joob<span>seek.me</span>
+				</div>	
+				<nav class="header__nav">
+					<ul class="header__nav_list">
+						<li class="header__nav_item">
+							<a href="#" class="header__nav_link header__nav_link--active">Шукати роботу</a>
+						</li>
+						<li class="header__nav_item">
+							<a href="#" class="header__nav_link">Чат</a>
+						</li>
+						<li class="header__nav_item">
+							<a href="#" class="header__nav_link">Розмістити резюме</a>
+						</li>
+					</ul>
+					<button class="header__nav_close">
+						<img src="./imgs/close.svg" alt="close" class="header__nav_close_icon" />
+					</button>
+				</nav>
+			</div>
+			<div class="header__user">
+				<button class="header__user_btn">Я</button>
+			</div>
+		</div>
+	</div>
+</header>
+
+			<main class="main">
+				<section class="section section--search">
+	<div class="container">
+		<div class="search-filters">
+			<div class="search-filters__search_w">
+				<div class="search-filters__input_w">
+					<img src="./imgs/search.svg" alt="search" class="search-filters__icon" />
+					<input type="text" class="search-filters__input" placeholder="Пошук за професією, навичками" />
+				</div>
+			</div>
+			<div class="search-filters__filters_w">
+				<div class="search-filters__filter">
+					<button class="search-filters__filter_btn">
+						<span class="search-filters__filter_text">Категорія</span>
+						<img src="./imgs/arrow_down.svg" alt="arrow" class="search-filters__filter_arrow" />
+					</button>
+				</div>
+				<div class="search-filters__filter">
+					<button class="search-filters__filter_btn">
+						<span class="search-filters__filter_text">Заробітна плата</span>
+						<img src="./imgs/arrow_down.svg" alt="arrow" class="search-filters__filter_arrow" />
+					</button>
+				</div>
+				<div class="search-filters__filter">
+					<button class="search-filters__filter_toggle search-filters__filter_toggle--active">
+						<span class="search-filters__filter_text">Віддалена робота</span>
+						<div class="search-filters__toggle_indicator"></div>
+					</button>
+				</div>
+				<div class="search-filters__filter">
+					<button class="search-filters__filter_toggle">
+						<span class="search-filters__filter_text">Без досвіду</span>
+						<div class="search-filters__toggle_indicator"></div>
+					</button>
+				</div>
+				<div class="search-filters__filter">
+					<button class="search-filters__filter_btn search-filters__filter_btn--more">
+						<span class="search-filters__filter_text">Фільтри</span>
+						<img src="./imgs/arrow_down.svg" alt="arrow" class="search-filters__filter_arrow" />
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+				<section class="section section--jobs">
+	<div class="container">
+		<div class="jobs__w">
+			<div class="jobs__list">
+				<div class="job-card">
+					<div class="job-card__header">
+						<div class="job-card__tags">
+							<div class="job-card__tag job-card__tag--hot">
+								<img src="./imgs/flame.svg" alt="flame" class="job-card__tag_icon" />
+								<span class="job-card__tag_text">Горяча Вакансія</span>
+							</div>
+							<div class="job-card__rating">
+								<img src="./imgs/star.svg" alt="star" class="job-card__star" />
+								<img src="./imgs/star.svg" alt="star" class="job-card__star" />
+								<img src="./imgs/star.svg" alt="star" class="job-card__star" />
+								<img src="./imgs/star.svg" alt="star" class="job-card__star" />
+							</div>
+						</div>
+					</div>
+					<div class="job-card__content">
+						<div class="job-card__title_w">
+							<h2 class="job-card__title">UI/UX Дізайнер поліграфіческій</h2>
+							<div class="job-card__salary">80 000 грн</div>
+						</div>
+						<div class="job-card__details">
+							<span class="job-card__detail">Київ</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Компанія</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Віддалено</span>
+						</div>
+						<div class="job-card__description">
+							<p>Повна зайнятість. Досвід роботи від 2 років. Ти — стратег у світі маркетингу, якого драйвить результат у кий хоче впливати на розвиток EdTech-продуктів у всьому світі? Тоді ця можливість...</p>
+						</div>
+						<div class="job-card__footer">
+							<div class="job-card__date">
+								<img src="./imgs/clock.svg" alt="clock" class="job-card__date_icon" />
+								<span class="job-card__date_text">1 день тому</span>
+							</div>
+							<button class="job-card__apply">
+								<span class="job-card__apply_text">Податися</span>
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<div class="job-card">
+					<div class="job-card__header">
+						<div class="job-card__tags"></div>
+					</div>
+					<div class="job-card__content">
+						<div class="job-card__title_w">
+							<h2 class="job-card__title">UI/UX Дізайнер поліграфіческій</h2>
+							<div class="job-card__salary">80 000 грн</div>
+						</div>
+						<div class="job-card__details">
+							<span class="job-card__detail">Київ</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Компанія</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Віддалено</span>
+						</div>
+						<div class="job-card__description">
+							<p>Повна зайнятість. Досвід роботи від 2 років. Ти — стратег у світі маркетингу, якого драйвить результат у кий хоче впливати на розвиток EdTech-продуктів у всьому світі? Тоді ця можливість...</p>
+						</div>
+						<div class="job-card__footer">
+							<div class="job-card__date">
+								<img src="./imgs/clock.svg" alt="clock" class="job-card__date_icon" />
+								<span class="job-card__date_text">1 день тому</span>
+							</div>
+							<button class="job-card__apply">
+								<span class="job-card__apply_text">Податися</span>
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<div class="job-card">
+					<div class="job-card__header">
+						<div class="job-card__tags">
+							<div class="job-card__tag job-card__tag--verified">
+								<img src="./imgs/check.svg" alt="check" class="job-card__tag_icon" />
+								<span class="job-card__tag_text">Перевірена Компанія</span>
+							</div>
+						</div>
+					</div>
+					<div class="job-card__content">
+						<div class="job-card__title_w">
+							<h2 class="job-card__title">UI/UX Дізайнер поліграфіческій</h2>
+							<div class="job-card__salary">80 000 грн</div>
+						</div>
+						<div class="job-card__details">
+							<span class="job-card__detail">Київ</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Компанія</span>
+							<span class="job-card__detail_separator"></span>
+							<span class="job-card__detail">Віддалено</span>
+						</div>
+						<div class="job-card__description">
+							<p>Повна зайнятість. Досвід роботи від 2 років. Ти — стратег у світі маркетингу, якого драйвить результат у кий хоче впливати на розвиток EdTech-продуктів у всьому світі? Тоді ця можливість...</p>
+						</div>
+						<div class="job-card__footer">
+							<div class="job-card__date">
+								<img src="./imgs/clock.svg" alt="clock" class="job-card__date_icon" />
+								<span class="job-card__date_text">1 день тому</span>
+							</div>
+							<button class="job-card__apply">
+								<span class="job-card__apply_text">Податися</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="jobs__sidebar"><div class="sidebar-draft">
+	<h3 class="sidebar-draft__title">Чорновик</h3>
+	<div class="sidebar-draft__list">
+		<div class="sidebar-draft__item">
+			<h4 class="sidebar-draft__item_title">Викладач англійскої мови</h4>
+			<div class="sidebar-draft__item_info">
+				<span class="sidebar-draft__item_salary">15 000 - 30 000 грн</span>
+				<span class="sidebar-draft__item_location">Віддалено</span>
+			</div>
+			<button class="sidebar-draft__item_comment">Додати комментар</button>
+		</div>
+		<div class="sidebar-draft__item">
+			<h4 class="sidebar-draft__item_title">Маркетолог</h4>
+			<div class="sidebar-draft__item_info">
+				<span class="sidebar-draft__item_salary">15 000 - 30 000 грн</span>
+				<span class="sidebar-draft__item_location">Харків</span>
+			</div>
+			<button class="sidebar-draft__item_comment">Додати комментар</button>
+		</div>
+		<div class="sidebar-draft__item">
+			<h4 class="sidebar-draft__item_title">Дизайнер</h4>
+			<div class="sidebar-draft__item_info">
+				<span class="sidebar-draft__item_salary">15 000 - 30 000 грн</span>
+				<span class="sidebar-draft__item_location">Харків</span>
+			</div>
+			<button class="sidebar-draft__item_comment">Додати комментар</button>
+		</div>
+	</div>
+	<button class="sidebar-draft__submit">Відправити всім резюме</button>
+</div>
+
+</div>
+		</div>
+	</div>
+</section>
+
+			</main>
+		</div>
+		<script src="js/script.min.js"></script>
+	</body>
+</html>
